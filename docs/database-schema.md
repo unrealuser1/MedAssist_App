@@ -1,0 +1,7 @@
+Patient
+|
+|-- Medication
+|
+|-- Appointment
+|
+|-- MedicalHistory
